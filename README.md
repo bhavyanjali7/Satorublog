@@ -30,17 +30,17 @@
 
 ## Screenshots
 
-![App Screenshot](https://firebasestorage.googleapis.com/v0/b/community-486c7.appspot.com/o/Screenshot%202023-07-27%20at%202.18.52%20PM-min.png?alt=media&token=08f2b34c-518e-4aac-b024-79ae748d46c6)
+![App Screenshot](./images/1.png)
 
 
-![App Screenshot](https://firebasestorage.googleapis.com/v0/b/community-486c7.appspot.com/o/Screenshot%202023-07-27%20at%202.19.00%20PM-min.png?alt=media&token=e050e154-5a20-41ba-b7a6-64f5866a97b5)
+![App Screenshot](./images/2.png)
 
 
 
-![App Screenshot](https://firebasestorage.googleapis.com/v0/b/community-486c7.appspot.com/o/Screenshot%202023-07-27%20at%202.19.15%20PM-min.png?alt=media&token=8f6310fd-5883-4e33-9b22-699ccb606712)
+![App Screenshot](./images/3.png)
 
 
-![App Screenshot](https://firebasestorage.googleapis.com/v0/b/community-486c7.appspot.com/o/Screenshot%202023-07-27%20at%202.19.30%20PM-min.png?alt=media&token=352a852f-ec75-4360-86f3-71e72cdc3692)
+![App Screenshot](./images/4.png)
 
 
 
